@@ -21,6 +21,10 @@
 		{
 			"Name": "MediaFrameworkUtilities",
 			"Enabled": true
+		},
+		{
+			"Name": "Composite",
+			"Enabled": true
 		}
 	],
 	"TargetPlatforms": [
