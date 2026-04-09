@@ -3,6 +3,13 @@
 	"EngineAssociation": "5.7",
 	"Category": "Samples",
 	"Description": "",
+	"Modules": [
+		{
+			"Name": "AbertayVirtualStudio",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
 	"Plugins": [
 		{
 			"Name": "AjaMedia",
@@ -15,7 +22,8 @@
 			"Name": "BlackmagicMedia",
 			"Enabled": true,
 			"SupportedTargetPlatforms": [
-				"Win64"
+				"Win64",
+				"Linux"
 			]
 		},
 		{
